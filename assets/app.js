@@ -7,7 +7,7 @@
    Example for India: "919876543210"
    ========================================================== */
 var CONFIG = {
-  phone: "919999999999",              // WhatsApp + call number
+  phone: "918800334580",              // WhatsApp + call number
   channel: "https://www.youtube.com/@sanatan_vandan"
 };
 /* ==========================================================
