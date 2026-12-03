@@ -1,7 +1,9 @@
 # सनातन वंदन — website
 
 Static one-page site for the [Sanatan Vandan](https://www.youtube.com/@sanatan_vandan) YouTube channel.
-Hosted on GitHub Pages. No build step, no backend, no database, no tracking.
+Hosted on GitHub Pages. No build step, no backend, no database.
+Visits and WhatsApp/call clicks are counted by Google Analytics when `CONFIG.ga` is set.
+The yatra interest form posts to a Google Form (`CONFIG.yatraForm`); without it, it opens WhatsApp.
 
 ## Services listed
 
