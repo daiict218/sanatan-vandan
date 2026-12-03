@@ -258,13 +258,23 @@
 
     <form id="yatraForm" class="form" novalidate>
       <fieldset class="chk">
-        <legend>कौन सी यात्रा? (एक या अधिक चुनें)</legend>
-        <label><input type="checkbox" name="yatra" value="काशी–अयोध्या–प्रयागराज"> काशी–अयोध्या–प्रयागराज</label>
+        <legend>कौन सी यात्रा? (एक या दोनों चुनें)</legend>
         <label><input type="checkbox" name="yatra" value="मथुरा–वृंदावन"> मथुरा–वृंदावन</label>
-        <label><input type="checkbox" name="yatra" value="चार धाम"> चार धाम</label>
-        <label><input type="checkbox" name="yatra" value="ज्योतिर्लिंग यात्रा"> ज्योतिर्लिंग यात्रा</label>
-        <label><input type="checkbox" name="yatra" value="नासिक कुंभ 2027"> नासिक कुंभ 2027</label>
-        <label><input type="checkbox" name="yatra" value="अन्य"> अन्य</label>
+        <label><input type="checkbox" name="yatra" value="वैष्णो देवी"> वैष्णो देवी</label>
+      </fieldset>
+
+      <fieldset class="chk">
+        <legend>कितने लोग?</legend>
+        <label><input type="radio" name="log" value="1"> 1</label>
+        <label><input type="radio" name="log" value="2"> 2</label>
+        <label><input type="radio" name="log" value="3–4"> 3–4</label>
+        <label><input type="radio" name="log" value="5+"> 5 या अधिक</label>
+      </fieldset>
+
+      <fieldset class="chk">
+        <legend>आप कहाँ रहते हैं?</legend>
+        <label><input type="radio" name="kahan" value="भारत"> भारत</label>
+        <label><input type="radio" name="kahan" value="विदेश"> विदेश</label>
       </fieldset>
 
       <label>आपका नाम
@@ -274,15 +284,6 @@
       <label>WhatsApp नंबर (देश कोड सहित)
         <input id="yPhone" type="tel" autocomplete="tel" required placeholder="जैसे: 9198XXXXXXXX">
       </label>
-
-      <div class="row2">
-        <label>शहर / देश
-          <input id="yShahar" type="text" placeholder="जैसे: इंदौर">
-        </label>
-        <label>कितने लोग?
-          <input id="yLog" type="number" min="1" max="50" inputmode="numeric" placeholder="जैसे: 4">
-        </label>
-      </div>
 
       <p class="err" id="yErr" hidden>कृपया नाम, WhatsApp नंबर और कम से कम एक यात्रा चुनें।</p>
 

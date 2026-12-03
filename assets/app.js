@@ -172,8 +172,8 @@ function telLink() {
     if (!naam || phone.replace(/\D/g, "").length < 10 || !picked.length) { err.hidden = false; return; }
     err.hidden = true;
 
-    var shahar = document.getElementById("yShahar").value.trim();
-    var log = document.getElementById("yLog").value.trim();
+    var val = function (n) { var r = f.querySelector("input[name=" + n + "]:checked"); return r ? r.value : ""; };
+    var shahar = val("kahan"), log = val("log");
     track("generate_lead", { method: "yatra_form", yatra: picked.join(", ") });
 
     if (!CONFIG.yatraForm) {
